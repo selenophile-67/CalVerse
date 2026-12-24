@@ -1,0 +1,1588 @@
+# Project: CalcVerse – The Ultimate All-in-One Calculator
+
+**Tagline: One Calculator. Infinite Possibilities.**
+
+## 1. Project Overview
+
+Design and develop a fully functional, advanced, modern, responsive, all-in-one calculator web application named **CalcVerse**, using HTML5, CSS3, and Vanilla JavaScript.
+
+The application should combine the functionalities of Windows Calculator, Desmos, GeoGebra, and professional scientific calculators while maintaining its own unique branding, modern interface, and innovative features.
+
+The platform should serve school students, college students, engineering students, programmers, researchers, teachers, professionals, and everyday users.
+
+The application must be a completely functional mathematical workspace rather than a basic calculator or static UI prototype. Every implemented button, mathematical operation, graph, converter, navigation element, and interactive feature must work correctly.
+
+## 2. Technology Stack and Restrictions
+
+Use the following technologies:
+
+- HTML5 for application structure.
+- CSS3 for styling, responsive design, themes, transitions, and animations.
+- Vanilla JavaScript (ES6+) for mathematical calculations, application logic, and interactions.
+- HTML5 Canvas and SVG for graph rendering and mathematical visualizations.
+- LocalStorage for calculation history, preferences, and memory.
+- IndexedDB for calculation notebooks and larger datasets.
+- JavaScript BigInt for large integer and programmer calculations.
+- Web Workers for computationally expensive operations.
+- Service Workers for offline functionality.
+- Web Speech API for optional voice input.
+
+Optional browser-compatible JavaScript libraries:
+
+- Math.js for mathematical calculations and expression parsing.
+- Nerdamer for symbolic mathematics and equation solving.
+- Decimal.js for high-precision calculations.
+- Plotly.js for interactive mathematical graphs.
+- Chart.js for statistical visualizations.
+- KaTeX for mathematical formula rendering.
+- Lucide Icons for professional interface icons.
+
+Strict requirements:
+
+- Do not use React, Angular, Vue, Next.js, TypeScript, Python, Node.js, Express, or any backend framework.
+- Do not require a backend server or external database.
+- All core calculations must execute directly inside the browser.
+- Keep HTML, CSS, and JavaScript in separate, properly organized files.
+- Ensure the application can be deployed on GitHub Pages, Netlify, Vercel, or Cloudflare Pages as a static website.
+- Ensure offline functionality by locally storing or caching necessary libraries and assets.
+
+## 3. Calculator Modes
+
+Create a collapsible sidebar containing the following calculator modes:
+
+1. Standard Calculator
+2. Scientific Calculator
+3. Graphing Calculator
+4. Programmer Calculator
+5. Equation Solver
+6. Matrix Calculator
+7. Calculus Calculator
+8. Statistical Calculator
+9. Probability Calculator
+10. Complex Number Calculator
+11. Fraction Calculator
+12. Geometry and Mensuration Calculator
+13. Number Theory Calculator
+14. Unit Converter
+15. Financial Calculator
+16. Date and Time Calculator
+17. Engineering and Physics Calculator
+18. Health and Lifestyle Calculator
+
+Each calculator mode must have its own dedicated interface, relevant input controls, mathematical operations, result display, and calculation history integration.
+
+## 4. Standard Calculator
+
+Develop a standard calculator for everyday mathematical calculations.
+
+Include:
+
+- Addition, subtraction, multiplication, and division.
+- Percentage calculations.
+- Modulus operations.
+- Square and square root.
+- Cube and cube root.
+- Reciprocal (1/x).
+- Positive and negative sign toggle.
+- Decimal calculations.
+- Absolute value.
+- Parentheses and nested expressions.
+- BODMAS/PEMDAS operator precedence.
+- Clear All (AC).
+- Clear Entry (CE).
+- Backspace.
+- Previous answer (ANS).
+- Continuous calculations.
+- Real-time expression preview.
+- Copy and paste functionality.
+- Undo and redo.
+- Complete keyboard support.
+
+Include memory functions:
+
+- MC – Memory Clear.
+- MR – Memory Recall.
+- M+ – Memory Addition.
+- M− – Memory Subtraction.
+- MS – Memory Store.
+- Memory list and management.
+
+Display both the mathematical expression and the calculated result.
+
+## 5. Scientific Calculator
+
+Develop a comprehensive scientific calculator suitable for advanced mathematics, physics, chemistry, and engineering.
+
+Include the following functionalities:
+
+### Trigonometric Functions
+
+- sin, cos, tan, cot, sec, cosec.
+- Inverse trigonometric functions.
+- Hyperbolic functions: sinh, cosh, tanh, coth, sech, cosech.
+- Inverse hyperbolic functions.
+- Degree, Radian, and Gradian modes.
+
+### Logarithmic Functions
+
+- Common logarithm (log10).
+- Natural logarithm (ln).
+- Binary logarithm (log2).
+- Custom-base logarithms.
+
+### Exponential and Power Functions
+
+- x², x³, xʸ.
+- eˣ, 10ˣ, 2ˣ.
+- Square root.
+- Cube root.
+- Nth root.
+- Reciprocal.
+
+### Advanced Mathematical Functions
+
+- Factorial.
+- Permutations.
+- Combinations.
+- Absolute value.
+- Floor and ceiling.
+- Rounding.
+- Sign function.
+- Random number generation.
+- Greatest common divisor.
+- Least common multiple.
+- Modulus.
+
+### Mathematical and Scientific Constants
+
+Include a searchable constants library containing:
+
+- Pi.
+- Euler's number.
+- Golden ratio.
+- Speed of light.
+- Planck's constant.
+- Gravitational constant.
+- Avogadro's number.
+- Boltzmann constant.
+- Universal gas constant.
+- Elementary charge.
+- Electron mass.
+- Proton mass.
+- Standard gravitational acceleration.
+
+Additional features:
+
+- SHIFT or 2nd function toggle.
+- Scientific notation.
+- Engineering notation.
+- Configurable decimal precision.
+- Exact fraction representation where possible.
+- Mathematical expression formatting.
+- Automatic function domain validation.
+
+## 6. Graphing Calculator
+
+Build a powerful interactive graphing calculator inspired by Desmos and GeoGebra.
+
+Allow users to enter mathematical equations and visualize them on an interactive coordinate plane.
+
+Support:
+
+- Linear equations.
+- Quadratic equations.
+- Cubic equations.
+- Polynomial functions.
+- Trigonometric functions.
+- Exponential functions.
+- Logarithmic functions.
+- Rational functions.
+- Absolute value functions.
+- Piecewise functions.
+- Parametric equations.
+- Polar equations.
+- Implicit equations.
+- Inequalities and shaded regions.
+
+### Graphing Features
+
+- Plot multiple equations simultaneously.
+- Assign unique colors to different equations.
+- Edit and delete equations.
+- Show or hide individual graphs.
+- Zoom in and out.
+- Mouse wheel zoom.
+- Touch-based pinch zoom.
+- Drag and pan the coordinate plane.
+- Reset graph position.
+- Full-screen graphing mode.
+- Adjustable X-axis and Y-axis ranges.
+- Toggle grid lines.
+- Toggle axis labels.
+- Display coordinates on hover.
+- Identify X-intercepts and Y-intercepts.
+- Find intersection points numerically.
+- Calculate roots and zeros.
+- Identify local maxima and minima.
+- Display asymptotes where supported.
+- Generate X-Y value tables.
+- Trace points along a graph.
+- Calculate slopes and tangent lines.
+- Visualize area under a curve.
+- Shade regions between two curves.
+- Export graphs as PNG or SVG.
+- Export coordinate tables as CSV.
+- Save graphs locally.
+
+### Interactive Parameter Sliders
+
+Allow users to define equations containing adjustable parameters.
+
+For example:
+
+y = ax² + bx + c
+
+Automatically generate sliders for a, b, and c. Whenever users adjust the sliders, update the graph instantly.
+
+Allow users to configure minimum values, maximum values, step sizes, and parameter animations.
+
+Ensure discontinuous functions are rendered correctly without connecting unrelated graph segments across undefined values.
+
+## 7. Programmer Calculator
+
+Develop an advanced programmer calculator suitable for computer science students, developers, and digital electronics students.
+
+### Number System Conversion
+
+Support simultaneous conversion between:
+
+- Binary – Base 2.
+- Octal – Base 8.
+- Decimal – Base 10.
+- Hexadecimal – Base 16.
+- Custom number bases from Base 2 to Base 36.
+
+Whenever a number is entered, automatically display its equivalent representation in the other number systems.
+
+Disable digits that are invalid for the currently selected number system.
+
+### Bitwise Operations
+
+Include:
+
+- AND.
+- OR.
+- XOR.
+- NOT.
+- NAND.
+- NOR.
+- XNOR.
+- Left shift.
+- Arithmetic right shift.
+- Logical right shift.
+- Rotate left.
+- Rotate right.
+- Bitmask operations.
+- Set, clear, and toggle bits.
+- Count set bits.
+
+### Word Size Selection
+
+Support:
+
+- BYTE – 8-bit.
+- WORD – 16-bit.
+- DWORD – 32-bit.
+- QWORD – 64-bit.
+
+Include signed and unsigned integer modes.
+
+### Interactive Binary Bit Editor
+
+Display individual binary bits as clickable buttons.
+
+Users should be able to toggle each bit between 0 and 1, and the corresponding decimal, hexadecimal, octal, signed, and unsigned representations should update instantly.
+
+### Additional Programming Features
+
+- One's complement.
+- Two's complement.
+- ASCII conversion.
+- Unicode conversion.
+- Character-to-binary conversion.
+- Binary-to-text conversion.
+- Binary-coded decimal (BCD).
+- Gray code conversion.
+- IEEE 754 floating-point representation.
+- Integer overflow detection.
+- Boolean expression evaluator.
+- Logic gate simulator.
+- Truth table generator.
+- Endianness conversion.
+- IP address calculator.
+- IPv4 subnet calculator.
+- Data storage conversion.
+- Bitmask generator.
+
+Use JavaScript BigInt for large integer and fixed-width bitwise calculations. Correctly implement word-size masking and signed integer interpretation rather than relying exclusively on JavaScript's standard 32-bit bitwise operators.
+
+## 8. Equation Solver
+
+Create an advanced equation-solving module.
+
+Support:
+
+- Linear equations.
+- Quadratic equations.
+- Cubic equations.
+- Polynomial equations.
+- Simultaneous linear equations.
+- Systems of equations containing multiple variables.
+- Exponential equations.
+- Logarithmic equations.
+- Trigonometric equations.
+- Numerical nonlinear equation solving.
+- Linear inequalities.
+- Quadratic inequalities.
+- Supported polynomial inequalities.
+
+For every supported equation, display:
+
+- Original equation.
+- Identified equation type.
+- Formula or solving method.
+- Step-by-step solution.
+- Intermediate calculations.
+- Final solution.
+- Graphical representation where applicable.
+- Verification by substituting the solution.
+
+Support real and complex roots.
+
+Clearly distinguish exact solutions from numerical approximations. If an equation cannot be solved using the available methods, display a meaningful limitation instead of fabricating a solution.
+
+## 9. Matrix Calculator
+
+Build a comprehensive matrix calculator suitable for engineering mathematics and linear algebra.
+
+Allow users to dynamically select matrix dimensions and enter matrix elements through an editable grid.
+
+Include:
+
+- Matrix addition.
+- Matrix subtraction.
+- Matrix multiplication.
+- Scalar multiplication.
+- Matrix division where mathematically defined through an inverse.
+- Matrix transpose.
+- Matrix determinant.
+- Matrix inverse.
+- Matrix adjoint.
+- Matrix minors.
+- Matrix cofactors.
+- Matrix trace.
+- Matrix rank.
+- Matrix powers.
+- Identity matrix generation.
+- Zero matrix generation.
+- Diagonal matrix generation.
+- Random matrix generation.
+- Row echelon form (REF).
+- Reduced row echelon form (RREF).
+- Gaussian elimination.
+- Gauss-Jordan elimination.
+- Eigenvalues.
+- Eigenvectors.
+- LU decomposition.
+- Solving systems of linear equations.
+
+Additional features:
+
+- Dynamically add or remove rows and columns.
+- Paste matrices from spreadsheets.
+- Import matrices from CSV files.
+- Export matrices and results.
+- Display step-by-step row operations.
+- Highlight pivot elements.
+- Display fractions or decimal results.
+- Validate matrix dimensions.
+- Detect singular matrices.
+- Explain why an operation is mathematically undefined.
+
+## 10. Calculus Calculator
+
+Develop a comprehensive calculus module.
+
+### Differentiation
+
+- First-order derivatives.
+- Second-order derivatives.
+- Higher-order derivatives.
+- Partial derivatives.
+- Product rule.
+- Quotient rule.
+- Chain rule.
+- Symbolic differentiation.
+- Numerical differentiation.
+- Tangent line equations.
+- Normal line equations.
+
+### Integration
+
+- Indefinite integration for supported symbolic expressions.
+- Definite integration.
+- Numerical integration.
+- Trapezoidal rule.
+- Simpson's rule.
+- Area under a curve.
+- Area between two curves.
+- Volume of revolution.
+
+### Limits and Series
+
+- Limits.
+- Left-hand limits.
+- Right-hand limits.
+- Limits at infinity.
+- Taylor series.
+- Maclaurin series.
+- Arithmetic series.
+- Geometric series.
+- Supported convergence and divergence checks.
+
+### Function Analysis
+
+- Stationary points.
+- Critical points.
+- Local maxima and minima.
+- Increasing and decreasing intervals.
+- Concavity.
+- Inflection points.
+
+Display formulas, mathematical steps, exact or approximate results, and graphical visualizations.
+
+For definite integrals, shade the relevant region on the graph.
+
+Do not present unsupported symbolic calculations as successfully solved expressions.
+
+## 11. Statistical Calculator
+
+Allow users to enter datasets manually, paste spreadsheet values, or import CSV files.
+
+### Descriptive Statistics
+
+Include:
+
+- Mean.
+- Median.
+- Mode.
+- Minimum.
+- Maximum.
+- Range.
+- Sum.
+- Count.
+- Weighted mean.
+- Geometric mean.
+- Harmonic mean.
+- Population variance.
+- Sample variance.
+- Population standard deviation.
+- Sample standard deviation.
+- Quartiles.
+- Percentiles.
+- Interquartile range.
+- Skewness.
+- Kurtosis.
+- Z-score.
+- Outlier detection.
+
+### Advanced Statistics
+
+- Covariance.
+- Pearson correlation coefficient.
+- Linear regression.
+- Polynomial regression.
+- Regression equation.
+- Coefficient of determination (R²).
+- Frequency distribution.
+- Standard error.
+- Confidence intervals.
+- Basic hypothesis testing.
+
+### Statistical Visualizations
+
+Include:
+
+- Bar charts.
+- Line charts.
+- Pie charts.
+- Histograms.
+- Scatter plots.
+- Box plots.
+- Frequency polygons.
+- Normal distribution curves.
+- Regression trendlines.
+
+Allow users to customize chart colors, labels, titles, and axis ranges.
+
+Support exporting statistical results and charts.
+
+## 12. Probability Calculator
+
+Develop a dedicated probability and combinatorics calculator.
+
+Include:
+
+- Permutations.
+- Combinations.
+- Factorial.
+- Conditional probability.
+- Bayes' theorem.
+- Independent events.
+- Dependent events.
+- Mutually exclusive events.
+- Union probability.
+- Intersection probability.
+- Complement probability.
+- Expected value.
+- Variance of random variables.
+- Binomial distribution.
+- Normal distribution.
+- Poisson distribution.
+- Uniform distribution.
+- Probability density functions.
+- Cumulative distribution functions.
+
+Include interactive probability simulations:
+
+- Coin toss simulator.
+- Dice rolling simulator.
+- Random event simulator.
+- Monte Carlo simulations.
+
+Display mathematical formulas, probability values, simulation results, and distribution graphs.
+
+## 13. Complex Number Calculator
+
+Support complex numbers in rectangular and polar forms.
+
+Include:
+
+- Complex addition.
+- Complex subtraction.
+- Complex multiplication.
+- Complex division.
+- Complex conjugate.
+- Magnitude.
+- Argument.
+- Complex powers.
+- Complex roots.
+- Complex exponential.
+- Complex logarithm.
+- Rectangular-to-polar conversion.
+- Polar-to-rectangular conversion.
+- Euler's formula.
+- De Moivre's theorem.
+
+Create an interactive Argand diagram that displays:
+
+- Real axis.
+- Imaginary axis.
+- Complex number coordinates.
+- Magnitude.
+- Argument.
+- Complex vectors.
+- Multiple complex numbers simultaneously.
+
+## 14. Fraction Calculator
+
+Support:
+
+- Proper fractions.
+- Improper fractions.
+- Mixed fractions.
+- Decimal numbers.
+- Negative fractions.
+
+Include:
+
+- Fraction addition.
+- Fraction subtraction.
+- Fraction multiplication.
+- Fraction division.
+- Fraction simplification.
+- Fraction comparison.
+- Fraction-to-decimal conversion.
+- Decimal-to-fraction conversion.
+- Fraction-to-percentage conversion.
+- Mixed number conversion.
+- Common denominator calculation.
+
+Display step-by-step solutions using properly formatted mathematical fractions.
+
+Use exact integer-based fraction arithmetic where possible.
+
+## 15. Geometry and Mensuration Calculator
+
+Develop a visual geometry calculator containing two-dimensional and three-dimensional shapes.
+
+### Two-Dimensional Shapes
+
+- Square.
+- Rectangle.
+- Triangle.
+- Equilateral triangle.
+- Isosceles triangle.
+- Right-angled triangle.
+- Circle.
+- Semicircle.
+- Ellipse.
+- Rhombus.
+- Parallelogram.
+- Trapezium.
+- Pentagon.
+- Hexagon.
+- Regular polygons.
+
+### Three-Dimensional Shapes
+
+- Cube.
+- Cuboid.
+- Sphere.
+- Hemisphere.
+- Cylinder.
+- Cone.
+- Frustum.
+- Pyramid.
+- Prism.
+- Torus.
+
+Calculate relevant properties:
+
+- Area.
+- Perimeter.
+- Circumference.
+- Volume.
+- Lateral surface area.
+- Curved surface area.
+- Total surface area.
+- Diagonals.
+- Radius.
+- Diameter.
+- Height.
+- Angles.
+
+### Coordinate Geometry
+
+Include:
+
+- Distance between two points.
+- Midpoint.
+- Section formula.
+- Slope.
+- Equation of a straight line.
+- Distance from a point to a line.
+- Angle between two lines.
+- Area of a triangle using coordinates.
+- Pythagorean theorem.
+- Sine rule.
+- Cosine rule.
+- Heron's formula.
+
+Display an interactive or dynamically labeled SVG diagram for every supported shape.
+
+Show the relevant formula, substitution of values, and final result.
+
+## 16. Number Theory Calculator
+
+Develop a number theory module useful for mathematics students and competitive programmers.
+
+Include:
+
+- HCF/GCD calculator.
+- LCM calculator.
+- Prime number checker.
+- Prime number generator.
+- Prime factorization.
+- Divisor finder.
+- Number of divisors.
+- Sum of divisors.
+- Modular arithmetic.
+- Modular exponentiation.
+- Modular inverse.
+- Euclidean algorithm.
+- Extended Euclidean algorithm.
+- Fibonacci sequence.
+- Arithmetic progression.
+- Geometric progression.
+- Harmonic progression.
+- Perfect number checker.
+- Armstrong number checker.
+- Palindrome number checker.
+- Roman numeral conversion.
+- Digital root.
+- Sum of digits.
+- Reverse number.
+- Number sequence generator.
+
+Use efficient algorithms such as:
+
+- Sieve of Eratosthenes.
+- Euclidean algorithm.
+- Binary exponentiation.
+- Fast Fibonacci algorithms.
+- Efficient prime factorization methods.
+
+Apply reasonable computational limits to expensive operations and display progress or cancellation options where necessary.
+
+## 17. Unit Converter
+
+Build a comprehensive unit conversion system with real-time bidirectional conversion.
+
+Include the following conversion categories:
+
+- Length and distance.
+- Mass and weight.
+- Temperature.
+- Area.
+- Volume.
+- Speed.
+- Time.
+- Pressure.
+- Energy.
+- Power.
+- Force.
+- Density.
+- Acceleration.
+- Torque.
+- Frequency.
+- Angle.
+- Digital storage.
+- Data transfer rate.
+- Fuel economy.
+- Electric current.
+- Voltage.
+- Electrical resistance.
+- Capacitance.
+- Inductance.
+- Magnetic field.
+- Luminous intensity.
+- Cooking measurements.
+- Currency.
+
+Support commonly used metric, imperial, scientific, and engineering units.
+
+Include:
+
+- Searchable unit selection.
+- Swap units button.
+- Real-time conversion.
+- Multiple simultaneous unit results.
+- Conversion formulas.
+- Frequently used conversions.
+- Favorite units.
+- Conversion history.
+- Copy results.
+
+For currency conversion, optionally integrate a free exchange-rate API. Display the exchange-rate source and timestamp. When offline, allow users to use clearly labeled cached rates or manually enter exchange rates.
+
+Do not display fabricated live exchange rates.
+
+## 18. Financial Calculator
+
+Develop a comprehensive financial calculation module.
+
+Include:
+
+- Simple interest calculator.
+- Compound interest calculator.
+- EMI calculator.
+- Home loan calculator.
+- Personal loan calculator.
+- Education loan calculator.
+- Car loan calculator.
+- SIP calculator.
+- Lumpsum investment calculator.
+- Fixed deposit calculator.
+- Recurring deposit calculator.
+- GST calculator.
+- Discount calculator.
+- Profit and loss calculator.
+- Percentage change calculator.
+- Inflation calculator.
+- CAGR calculator.
+- Return on investment calculator.
+- Break-even calculator.
+- Savings goal calculator.
+- Retirement savings estimator.
+- Tip calculator.
+- Bill splitting calculator.
+- Currency converter.
+
+Display:
+
+- Principal amount.
+- Interest amount.
+- Total payable amount.
+- Estimated maturity value.
+- Monthly payment.
+- Investment growth.
+- Year-wise breakdown.
+- Loan amortization schedule.
+- Principal versus interest charts.
+- Investment growth charts.
+
+Support different currencies, interest rates, compounding frequencies, payment frequencies, and investment durations.
+
+Clearly label financial projections as estimates rather than guaranteed returns.
+
+## 19. Date and Time Calculator
+
+Include:
+
+- Age calculator.
+- Date difference calculator.
+- Time difference calculator.
+- Add or subtract days.
+- Add or subtract weeks.
+- Add or subtract months.
+- Add or subtract years.
+- Working days calculator.
+- Countdown calculator.
+- Leap year checker.
+- Day of the week finder.
+- Time zone converter.
+- Unix timestamp converter.
+- Stopwatch.
+- Countdown timer.
+- Pomodoro timer.
+
+Display age in years, months, and days.
+
+Correctly handle leap years, different month lengths, time zones, and daylight saving time wherever applicable.
+
+## 20. Engineering and Physics Calculator
+
+Develop specialized calculators for engineering and science students.
+
+### Electrical Engineering
+
+- Ohm's law.
+- Voltage calculator.
+- Current calculator.
+- Resistance calculator.
+- Electrical power calculator.
+- Series resistance.
+- Parallel resistance.
+- Series capacitance.
+- Parallel capacitance.
+- Resistor color code calculator.
+- RC time constant.
+- Electrical energy consumption.
+
+### Mechanics
+
+- Force.
+- Mass.
+- Acceleration.
+- Momentum.
+- Work.
+- Power.
+- Kinetic energy.
+- Potential energy.
+- Projectile motion.
+- Circular motion.
+- Torque.
+- Friction.
+
+### Thermodynamics
+
+- Heat energy.
+- Specific heat capacity.
+- Ideal gas law.
+- Thermal expansion.
+- Temperature conversion.
+- Thermal efficiency.
+
+### Optics and Waves
+
+- Lens formula.
+- Mirror formula.
+- Magnification.
+- Refractive index.
+- Frequency.
+- Wavelength.
+- Wave speed.
+
+### Chemistry
+
+- Molar mass.
+- Molarity.
+- Dilution.
+- Mole calculation.
+- Percentage composition.
+- pH and pOH calculations for supported cases.
+
+### Computer Science and Digital Electronics
+
+- Logic gates.
+- Boolean algebra.
+- Truth tables.
+- Number system conversion.
+- Data storage calculations.
+- Data transfer time.
+- IP address calculations.
+- Subnet masks.
+
+Each engineering calculator must display the formula, variable definitions, unit selections, substituted values, and final result.
+
+## 21. Health and Lifestyle Calculator
+
+Include:
+
+- BMI calculator.
+- BMR calculator.
+- Estimated daily calorie requirements.
+- Estimated ideal body weight ranges.
+- Body fat estimation.
+- Water intake estimation.
+- Target heart rate estimation.
+- Walking distance calculator.
+- Running speed calculator.
+- Pace calculator.
+- Sleep duration calculator.
+
+Display the formula used, relevant limitations, and a notice that the results are general estimates rather than medical diagnoses.
+
+Do not apply adult-specific formulas to children without appropriate validation.
+
+## 22. Centralized Mathematical Expression Engine
+
+Develop a reusable mathematical calculation engine that powers all relevant calculator modes.
+
+The engine must support:
+
+- Operator precedence.
+- Nested parentheses.
+- Mathematical constants.
+- Mathematical variables.
+- Implicit multiplication.
+- Function composition.
+- Negative numbers.
+- Decimal numbers.
+- Scientific notation.
+- Fractions.
+- Complex numbers.
+- Large integers.
+- Previous answer references.
+- User-defined functions.
+- Configurable precision.
+
+Do not use JavaScript eval() or the Function() constructor to evaluate user-entered expressions.
+
+Implement a secure mathematical parser using tokenization, an Abstract Syntax Tree, the Shunting Yard algorithm, or a trusted mathematical parsing library with restricted capabilities.
+
+Handle:
+
+- Division by zero.
+- Invalid mathematical expressions.
+- Undefined operations.
+- Domain errors.
+- Integer overflow.
+- Floating-point precision errors.
+- Unmatched parentheses.
+- Invalid function arguments.
+- Invalid number system digits.
+- Extremely large calculations.
+- Computational timeouts.
+
+Never display misleading or fabricated mathematical results.
+
+## 23. Step-by-Step Solution System
+
+Implement a dedicated "Show Steps" feature.
+
+Whenever supported, allow users to view a detailed mathematical explanation of their calculation.
+
+Display:
+
+1. Original expression.
+2. Mathematical rule or formula used.
+3. Substitution of values.
+4. Intermediate calculations.
+5. Simplification steps.
+6. Final answer.
+7. Verification where applicable.
+
+Use KaTeX or another browser-compatible mathematical formatting library to display professional mathematical equations.
+
+Generate steps from actual mathematical rules and operations rather than using hardcoded or fabricated explanations.
+
+## 24. Formula Library
+
+Create a dedicated searchable formula library.
+
+Organize formulas into categories:
+
+- Basic mathematics.
+- Algebra.
+- Trigonometry.
+- Calculus.
+- Linear algebra.
+- Geometry.
+- Mensuration.
+- Statistics.
+- Probability.
+- Physics.
+- Chemistry.
+- Electrical engineering.
+- Mechanical engineering.
+- Computer science.
+- Finance.
+
+Each formula should include:
+
+- Formula name.
+- Mathematical representation.
+- Description.
+- Variable definitions.
+- Relevant units.
+- Worked example.
+- Related formulas.
+- Button to open the corresponding calculator.
+
+Allow users to bookmark and search formulas.
+
+## 25. Calculation History and Memory
+
+Implement a comprehensive calculation history system using LocalStorage or IndexedDB.
+
+Include:
+
+- Automatic saving of completed calculations.
+- Date and time of calculations.
+- Calculator mode identification.
+- Original expressions.
+- Calculated results.
+- Search history.
+- Filter by calculator mode.
+- Reuse previous calculations.
+- Copy previous expressions.
+- Copy previous results.
+- Edit and recalculate previous expressions.
+- Bookmark important calculations.
+- Delete individual entries.
+- Clear complete history.
+- Export history as CSV or JSON.
+- Import previously exported history.
+- Persistent memory functions.
+
+Include a privacy mode that disables automatic calculation history recording.
+
+Provide a confirmation dialog before permanently deleting all saved history.
+
+## 26. Mathematical Notebooks
+
+Create a mathematical notebook feature where users can organize calculations and study material.
+
+Allow users to:
+
+- Create multiple notebooks.
+- Rename notebooks.
+- Add mathematical expressions.
+- Add calculated results.
+- Add graphs.
+- Add formulas.
+- Add personal notes.
+- Organize calculations into sections.
+- Save notebooks locally.
+- Duplicate notebooks.
+- Delete notebooks.
+- Export notebooks as printable documents or structured files.
+
+All notebooks should remain available after refreshing or reopening the application.
+
+## 27. Smart Input Assistant
+
+Implement an intelligent mathematical input assistant.
+
+Include:
+
+- Autocomplete for mathematical functions.
+- Suggestions for mathematical constants.
+- Automatic bracket completion.
+- Mathematical symbol suggestions.
+- Syntax highlighting.
+- Invalid expression detection.
+- Real-time expression validation.
+- Function argument hints.
+- Context-sensitive tooltips.
+- Searchable mathematical functions.
+- Support for pasted mathematical expressions.
+- Automatic normalization of supported mathematical symbols.
+
+Allow users to define and save custom mathematical functions, such as:
+
+f(x) = x² + 3x + 5
+
+Allow these functions to be reused in scientific calculations and graph plotting.
+
+## 28. Voice Calculator
+
+Implement optional voice-based calculation using the Web Speech API where supported.
+
+Allow users to speak expressions such as:
+
+- What is 25 multiplied by 12?
+- Calculate the square root of 144.
+- Convert 100 kilometers into miles.
+- Calculate sine of 30 degrees.
+
+Convert recognized speech into supported mathematical expressions and display the expression before calculation.
+
+Include:
+
+- Microphone button.
+- Listening indicator.
+- Speech recognition status.
+- Recognized text preview.
+- Manual correction.
+- Optional spoken result using speech synthesis.
+- Microphone permission handling.
+
+Provide manual input as a fallback when speech recognition is unavailable.
+
+## 29. Floating Calculator and Split-Screen Mode
+
+Create a compact floating calculator that can be opened while using other calculator modules.
+
+The floating calculator should:
+
+- Be draggable.
+- Be resizable.
+- Support minimize and close controls.
+- Remain visible within the application.
+- Provide essential arithmetic operations.
+
+Also implement split-screen mode, allowing users to open two calculator modules simultaneously.
+
+Examples:
+
+- Scientific calculator and graphing calculator.
+- Programmer calculator and standard calculator.
+- Equation solver and graphing calculator.
+- Matrix calculator and formula library.
+
+Allow users to resize the panels and transfer expressions or results between them.
+
+## 30. User Interface and User Experience
+
+Design a premium, futuristic, professional, visually appealing interface.
+
+The application should have its own unique branding and visual identity.
+
+### Main Application Layout
+
+Include:
+
+- Top navigation bar.
+- CalcVerse logo and branding.
+- Global calculator search.
+- Theme toggle.
+- Settings button.
+- Collapsible sidebar.
+- Calculator category navigation.
+- Main calculator workspace.
+- Expandable history panel.
+- Memory panel.
+- Formula library access.
+- Notebook access.
+- Footer.
+
+### Dashboard
+
+Create a dashboard containing:
+
+- Welcome message.
+- Calculator mode cards.
+- Recently used calculators.
+- Favorite calculators.
+- Recent calculations.
+- Bookmarked formulas.
+- Quick calculation input.
+- Saved notebooks.
+- Search bar.
+
+Allow users to directly open any calculator from the dashboard.
+
+### Calculator Interface
+
+Include:
+
+- Large, readable result display.
+- Mathematical expression display.
+- Responsive calculator buttons.
+- Clearly separated function categories.
+- Professional mathematical symbols.
+- Color-coded operation buttons.
+- Active button states.
+- Hover effects.
+- Smooth button animations.
+- Tooltips.
+- Copy result button.
+- Show Steps button.
+- History button.
+- Full-screen mode.
+
+### Design Style
+
+Use:
+
+- Modern typography.
+- Clean spacing.
+- Rounded corners.
+- Professional cards.
+- Subtle shadows.
+- Smooth transitions.
+- Minimal gradients.
+- Consistent iconography.
+- Carefully designed micro-interactions.
+- Accessible color contrast.
+
+Avoid excessive animations, cluttered layouts, and unnecessary decorative elements.
+
+## 31. Themes and Personalization
+
+Include multiple customizable themes:
+
+- Light mode.
+- Dark mode.
+- AMOLED black mode.
+- Glassmorphism theme.
+- Minimal theme.
+- Midnight blue theme.
+- Custom accent color theme.
+- System default theme.
+
+Allow users to customize:
+
+- Accent colors.
+- Font size.
+- Calculator button size.
+- Display size.
+- Decimal precision.
+- Number formatting.
+- Scientific notation preferences.
+- Default angle mode.
+- Default calculator mode.
+- Default currency.
+- Animation preferences.
+- Sound effects.
+- History recording.
+- Sidebar appearance.
+
+Save all preferences locally.
+
+## 32. Keyboard Shortcuts
+
+Implement complete keyboard support.
+
+Include:
+
+- Enter – Calculate.
+- Escape – Clear calculation.
+- Backspace – Delete last character.
+- Ctrl + Z – Undo.
+- Ctrl + Shift + Z – Redo.
+- Ctrl + C – Copy selected content or result.
+- Ctrl + V – Paste expression.
+- Ctrl + K – Open global search.
+- Alt + 1 – Standard calculator.
+- Alt + 2 – Scientific calculator.
+- Alt + 3 – Graphing calculator.
+- Alt + 4 – Programmer calculator.
+- Alt + 5 – Equation solver.
+- Alt + 6 – Matrix calculator.
+
+Support numeric keypad input and mathematical operators.
+
+Avoid interfering with standard browser shortcuts and normal text editing.
+
+Create a keyboard shortcut reference panel.
+
+## 33. Accessibility and Responsive Design
+
+Ensure the application works smoothly on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android smartphones.
+- iPhones.
+- Different screen sizes and orientations.
+
+Implement:
+
+- Semantic HTML.
+- Accessible labels.
+- ARIA attributes.
+- Screen reader support.
+- Visible keyboard focus indicators.
+- High-contrast mode.
+- Reduced motion support.
+- Accessible tooltips.
+- Touch-friendly calculator buttons.
+- Responsive navigation.
+- Accessible mathematical result announcements.
+- Error indicators that do not rely exclusively on color.
+
+On mobile devices, convert the sidebar into a collapsible drawer and adapt advanced calculator layouts to smaller screens.
+
+## 34. Progressive Web App and Offline Functionality
+
+Convert CalcVerse into an installable Progressive Web App (PWA).
+
+Include:
+
+- Web app manifest.
+- Application icons.
+- Service worker.
+- Offline caching.
+- Installable desktop and mobile experience.
+- Standalone display mode.
+- Offline status indicator.
+- Application update notification.
+
+All core mathematical operations must remain functional without internet access after the necessary application assets have been cached.
+
+Internet-dependent features, such as live currency rates or certain speech recognition implementations, must display appropriate offline messages and fallback options.
+
+## 35. Export and Sharing Features
+
+Allow users to export:
+
+- Calculation results.
+- Calculation history.
+- Mathematical graphs.
+- Statistical charts.
+- Matrix results.
+- Formula collections.
+- Mathematical notebooks.
+- Financial reports.
+- Coordinate tables.
+
+Support relevant formats such as:
+
+- PNG.
+- SVG.
+- CSV.
+- JSON.
+- Plain text.
+- Printable PDF through the browser's print functionality.
+
+Include copy-to-clipboard functionality and print-friendly layouts.
+
+## 36. Performance Optimization
+
+Ensure the application remains fast, stable, and responsive.
+
+Implement:
+
+- Lazy loading of calculator modules.
+- Efficient DOM manipulation.
+- Debounced input handling.
+- Optimized graph rendering.
+- Adaptive graph sampling.
+- Web Workers for expensive calculations.
+- Efficient mathematical algorithms.
+- Reasonable input limits.
+- Cancellation of long-running calculations.
+- Local caching where appropriate.
+- Optimized images and icons.
+- Minimal unnecessary dependencies.
+- Efficient memory management.
+
+Prevent infinite loops, browser freezing, excessive memory consumption, and unresponsive interfaces.
+
+## 37. Project Folder Structure
+
+Organize the project using a clean and modular folder structure.
+
+Include:
+
+- index.html
+- README.md
+- manifest.json
+- service-worker.js
+
+Create a css folder containing:
+
+- style.css
+- calculator.css
+- dashboard.css
+- graphing.css
+- themes.css
+- animations.css
+- responsive.css
+
+Create a js folder containing:
+
+- app.js
+- navigation.js
+- settings.js
+- history.js
+- keyboard.js
+- storage.js
+
+Create a js/core folder containing:
+
+- math-engine.js
+- tokenizer.js
+- expression-parser.js
+- validation.js
+- precision.js
+- error-handler.js
+
+Create a js/calculators folder containing separate JavaScript files for every calculator mode.
+
+Create a js/features folder containing:
+
+- formula-library.js
+- step-solver.js
+- voice-input.js
+- notebooks.js
+- export.js
+- floating-calculator.js
+- split-screen.js
+
+Create a js/workers folder containing mathematical Web Workers.
+
+Create a data folder containing:
+
+- formulas.json
+- constants.json
+- units.json
+
+Create an assets folder containing:
+
+- Icons.
+- Images.
+- Fonts.
+- Locally stored JavaScript libraries.
+
+Create a tests folder containing mathematical and functional test files.
+
+Maintain clean, reusable, well-commented, and maintainable code.
+
+## 38. Testing and Validation
+
+Thoroughly test every implemented calculator module.
+
+Verify the following example calculations:
+
+- 2 + 3 × 4 = 14.
+- (2 + 3) × 4 = 20.
+- 0.1 + 0.2 = 0.3 at appropriate precision.
+- Square root of 144 = 12.
+- sin(90°) = 1.
+- cos(0°) = 1.
+- 5! = 120.
+- log10(1000) = 3.
+- Binary 1010 = Decimal 10.
+- Hexadecimal FF = Decimal 255.
+- GCD(48, 18) = 6.
+- LCM(12, 18) = 36.
+- 0°C = 32°F.
+- x² − 5x + 6 = 0 has roots 2 and 3.
+- Mean of 2, 4, and 6 = 4.
+- Division by zero displays an appropriate error.
+- Singular matrix inversion displays an appropriate error.
+
+Also test:
+
+- Empty inputs.
+- Invalid mathematical expressions.
+- Unmatched parentheses.
+- Extremely large numbers.
+- Invalid number-system digits.
+- Floating-point precision.
+- Complex number operations.
+- Matrix dimension compatibility.
+- Graph discontinuities.
+- Invalid imported files.
+- Corrupted local storage data.
+- Keyboard navigation.
+- Theme persistence.
+- History persistence.
+- Mobile responsiveness.
+- Accessibility.
+- Offline functionality.
+- Export and import functionality.
+
+Do not claim that a feature has been tested unless the relevant tests have actually been executed.
+
+## 39. README and Documentation
+
+Generate a comprehensive README.md file containing:
+
+- Project title and tagline.
+- Project overview.
+- Problem statement.
+- Objectives.
+- Complete feature list.
+- Calculator modes.
+- Technology stack.
+- Project folder structure.
+- Installation instructions.
+- Local development instructions.
+- Usage guide.
+- Keyboard shortcuts.
+- Screenshots or instructions for adding screenshots.
+- Mathematical libraries used.
+- Offline functionality.
+- Deployment instructions.
+- Testing instructions.
+- Known limitations.
+- Future enhancements.
+- Contribution guidelines.
+- License information.
+
+The README should be professionally formatted and ready to upload to GitHub.
+
+## 40. Development and Implementation Instructions
+
+Develop the application in the following phases:
+
+Phase 1: Build the main application layout, navigation, mathematical engine, standard calculator, and scientific calculator.
+
+Phase 2: Implement the programmer calculator, number theory calculator, fraction calculator, and unit converter.
+
+Phase 3: Implement graphing, equation solving, matrices, calculus, complex numbers, statistics, and probability.
+
+Phase 4: Implement geometry, finance, engineering, date and time, and health calculators.
+
+Phase 5: Add calculation history, formula library, mathematical notebooks, voice input, floating calculator, split-screen mode, themes, and personalization.
+
+Phase 6: Implement PWA functionality, offline support, accessibility, export features, performance optimization, and comprehensive testing.
+
+Phase 7: Complete documentation and prepare the application for static website deployment.
+
+## 41. Final Expected Outcome
+
+The final product should be a complete, visually impressive, mathematically accurate, fully functional all-in-one calculator web application.
+
+CalcVerse should provide users with a unified platform for everyday arithmetic, advanced scientific calculations, mathematical graphing, programming operations, engineering calculations, equation solving, statistics, financial planning, unit conversions, and educational mathematical tools.
+
+Prioritize functionality, mathematical accuracy, performance, accessibility, clean architecture, responsive design, and exceptional UI/UX.
+
+Do not create a static prototype, placeholder interface, or partially functional calculator with decorative buttons.
+
+Every implemented calculator mode, mathematical operation, graph, converter, menu, setting, and interactive element must perform its intended function.
+
+Do not hardcode results, fabricate mathematical explanations, or display fake data. Clearly communicate any unsupported mathematical operation or browser limitation.
+
+Generate the complete HTML, CSS, and JavaScript source code with all necessary supporting files. Implement the project as a working application rather than merely explaining how to build it.
+
+Run available tests, fix identified errors, verify core functionality, and provide a final implementation report describing completed features, verified functionality, known limitations, and deployment instructions.
+
+**Build CalcVerse as the ultimate mathematical workspace — one application capable of replacing multiple individual calculator tools while providing an intuitive, modern, and professional user experience.**

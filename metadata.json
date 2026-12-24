@@ -1,0 +1,6 @@
+{
+  "name": "CalcVerse",
+  "description": "CalcVerse – The Ultimate All-in-One Calculator. One Calculator. Infinite Possibilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
