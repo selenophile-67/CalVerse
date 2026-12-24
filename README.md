@@ -1,6 +1,6 @@
 # CalcVerse — The Ultimate All-in-One Calculator
 
-<p align="center">*One Calculator. Infinite Possibilities.* </p>
+<p align="center"><strong>One Calculator. Infinite Possibilities.</strong></p>
 
 CalcVerse is a modern, responsive, offline-capable mathematical workspace uniting 18 specialized calculator modes, an interactive graphing plane, step-by-step explanations, a searchable KaTeX formula library, IndexedDB mathematical notebooks, voice input, split-screen mode, and a draggable floating calculator — all running directly inside the browser.
 
